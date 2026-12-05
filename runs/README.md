@@ -1,70 +1,70 @@
-# 2026-12-02
+# 2026-12-05
 
 ## Inputs: 1000, Queries 20
 
 | solution              |   setup_time |   preproc_time |   run_time |
 |:----------------------|-------------:|---------------:|-----------:|
-| bori_aron_solution_2  |     0.343774 |       0.354293 |   0.328487 |
-| solution-1            |     7.21318  |       1e-06    |   0.328547 |
-| barab-szabi-2         |     4.45027  |       0.34786  |   0.334538 |
-| barab-szabi-1         |     0.36486  |       0.334843 |   0.347769 |
-| Bori_Aron_solution-1  |     4.38961  |       0.417677 |   0.384148 |
-| solution-2-mark-virag |     0.358774 |       0.342842 |   0.560359 |
+| solution-1            |     7.22769  |       8e-06    |   0.288701 |
+| barab-szabi-1         |     0.361782 |       0.355489 |   0.350451 |
+| barab-szabi-2         |     5.29906  |       0.361356 |   0.353962 |
+| bori_aron_solution_2  |     0.346583 |       0.357017 |   0.362576 |
+| Bori_Aron_solution-1  |     4.07966  |       0.44042  |   0.409038 |
+| solution-2-mark-virag |     0.362833 |       0.362174 |   0.598737 |
 
 ## Inputs: 10000, Queries 50
 
 | solution              |   setup_time |   preproc_time |   run_time |
 |:----------------------|-------------:|---------------:|-----------:|
-| bori_aron_solution_2  |     0.337937 |       0.347701 |   0.333893 |
-| barab-szabi-2         |     0.355439 |       0.357744 |   0.340878 |
-| barab-szabi-1         |     0.350914 |       0.347485 |   0.358565 |
-| Bori_Aron_solution-1  |     0.339067 |       0.443476 |   0.434569 |
-| solution-2-mark-virag |     0.354556 |       0.340039 |   0.571543 |
+| bori_aron_solution_2  |     0.369863 |       0.365761 |   0.355617 |
+| barab-szabi-2         |     0.372322 |       0.361352 |   0.375794 |
+| barab-szabi-1         |     0.375182 |       0.399493 |   0.389529 |
+| Bori_Aron_solution-1  |     0.352298 |       0.454621 |   0.478928 |
+| solution-2-mark-virag |     0.382472 |       0.355622 |   0.619652 |
 
 ## Inputs: 50000, Queries 200
 
 | solution              |   setup_time |   preproc_time |   run_time |
 |:----------------------|-------------:|---------------:|-----------:|
-| bori_aron_solution_2  |     0.342704 |       0.375336 |   0.337163 |
-| barab-szabi-2         |     0.357143 |       0.360884 |   0.342859 |
-| barab-szabi-1         |     0.347956 |       0.370452 |   0.376725 |
-| Bori_Aron_solution-1  |     0.343383 |       0.48281  |   0.453579 |
-| solution-2-mark-virag |     0.35692  |       0.363498 |   0.592311 |
+| barab-szabi-2         |     0.375571 |       0.382371 |   0.378722 |
+| bori_aron_solution_2  |     0.371704 |       0.399209 |   0.382842 |
+| barab-szabi-1         |     0.36664  |       0.39419  |   0.401468 |
+| Bori_Aron_solution-1  |     0.365353 |       0.526535 |   0.48011  |
+| solution-2-mark-virag |     0.382247 |       0.387862 |   0.63237  |
 
 ## Inputs: 250000, Queries 500
 
 | solution              |   setup_time |   preproc_time |   run_time |
 |:----------------------|-------------:|---------------:|-----------:|
-| bori_aron_solution_2  |     0.343733 |       0.479735 |   0.347311 |
-| barab-szabi-2         |     0.354684 |       0.436197 |   0.380601 |
-| barab-szabi-1         |     0.3504   |       0.459492 |   0.471641 |
-| Bori_Aron_solution-1  |     0.342973 |       0.634855 |   0.52683  |
-| solution-2-mark-virag |     0.353434 |       0.457443 |   0.64746  |
+| bori_aron_solution_2  |     0.371732 |       0.501617 |   0.370703 |
+| barab-szabi-2         |     0.382604 |       0.481959 |   0.41585  |
+| barab-szabi-1         |     0.381101 |       0.486656 |   0.488448 |
+| Bori_Aron_solution-1  |     0.377591 |       0.687559 |   0.503148 |
+| solution-2-mark-virag |     0.394503 |       0.497598 |   0.729524 |
 
 ## Inputs: 1000000, Queries 1000
 
 | solution              |   setup_time |   preproc_time |   run_time |
 |:----------------------|-------------:|---------------:|-----------:|
-| bori_aron_solution_2  |     0.345643 |       0.880991 |   0.378666 |
-| barab-szabi-2         |     0.354232 |       0.654388 |   0.439909 |
-| Bori_Aron_solution-1  |     0.342301 |       1.18681  |   0.609752 |
-| barab-szabi-1         |     0.354756 |       0.727343 |   0.825524 |
-| solution-2-mark-virag |     0.359772 |       0.699011 |   0.986917 |
+| bori_aron_solution_2  |     0.3765   |       0.895711 |   0.395813 |
+| barab-szabi-2         |     0.364176 |       0.668676 |   0.507421 |
+| Bori_Aron_solution-1  |     0.369694 |       1.23192  |   0.514047 |
+| barab-szabi-1         |     0.377103 |       0.793856 |   0.854444 |
+| solution-2-mark-virag |     0.3657   |       0.751669 |   1.01823  |
 
 ## Inputs: 10000000, Queries 1000
 
 | solution              |   setup_time |   preproc_time |   run_time |
 |:----------------------|-------------:|---------------:|-----------:|
-| bori_aron_solution_2  |     0.340692 |        6.85427 |   0.632993 |
-| barab-szabi-2         |     0.347623 |        4.65638 |   0.755222 |
-| Bori_Aron_solution-1  |     0.344851 |        9.27718 |   0.904687 |
-| barab-szabi-1         |     0.350711 |        4.46805 |   6.06919  |
-| solution-2-mark-virag |     0.378676 |        4.52747 |   6.46533  |
+| bori_aron_solution_2  |     0.375799 |        7.49607 |   0.665733 |
+| barab-szabi-2         |     0.377241 |        5.58837 |   0.793032 |
+| Bori_Aron_solution-1  |     0.366221 |        9.86207 |   0.990798 |
+| barab-szabi-1         |     0.374836 |        4.78087 |   6.67263  |
+| solution-2-mark-virag |     0.380784 |        4.77238 |   7.06692  |
 
 ## Inputs: 100000000, Queries 10000
 
 | solution             |   setup_time |   preproc_time |   run_time |
 |:---------------------|-------------:|---------------:|-----------:|
-| barab-szabi-2        |     0.804157 |        71.8089 |    3.59445 |
-| bori_aron_solution_2 |     0.458097 |       108.432  |   14.4602  |
-| Bori_Aron_solution-1 |     0.341494 |       148.98   |   25.5279  |
+| barab-szabi-2        |     0.75769  |        73.5008 |    3.69675 |
+| bori_aron_solution_2 |     0.541008 |       109.883  |   12.9388  |
+| Bori_Aron_solution-1 |     0.364379 |       149.687  |   26.3344  |
